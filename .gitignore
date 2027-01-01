@@ -1,0 +1,9 @@
+# Secrets — ne jamais versionner
+.env
+.env.*
+*.pem
+*.key
+
+# Système
+.DS_Store
+Thumbs.db
